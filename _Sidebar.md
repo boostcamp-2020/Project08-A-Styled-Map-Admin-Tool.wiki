@@ -10,7 +10,7 @@
 <details>
     <summary>Week 1</summary>
     <ul>
-        <li><a href='https://www.notion.so/week1-day2-af08a79167c546858a7157ab65b2cbc5'>회의록(201027)</a></li>
+        <li><a href=''>회의록(201116)</a></li>
     </ul>
 
 </details>
