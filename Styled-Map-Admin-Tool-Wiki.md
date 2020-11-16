@@ -1,7 +1,3 @@
-# Styled Map Admin Tool Wiki
-부스트캠프 그룹프로젝트08 A팀입니다. 😁
-<br>
-
 # 멤버 👨‍💻👩‍💻
 - J082 박은식
 - J123 위정훈
