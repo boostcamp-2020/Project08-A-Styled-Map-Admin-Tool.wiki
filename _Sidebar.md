@@ -2,7 +2,7 @@
 
 
 ## 문서
-
+[Ground Rule](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Ground-Rule)
 
 ## Daily Scrum
 
