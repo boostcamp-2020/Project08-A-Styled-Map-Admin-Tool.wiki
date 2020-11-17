@@ -5,7 +5,7 @@
 [Ground Rule](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Ground-Rule) <br/>
 [프로젝트 권장사항 정리](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B6%8C%EC%9E%A5%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
 
-## Daily Scrum
+## 회의록
 
 <details>
     <summary>Week 1</summary>
