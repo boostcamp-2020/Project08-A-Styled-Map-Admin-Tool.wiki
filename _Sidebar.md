@@ -3,7 +3,7 @@
 
 ## 문서
 [Ground Rule](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Ground-Rule) <br/>
-[프로젝트 요구사항 분석](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B6%8C%EC%9E%A5%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC)
+[프로젝트 요구사항 분석](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)
 
 ## 회의록
 
