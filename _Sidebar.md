@@ -7,6 +7,10 @@
 [UI 기획서🖌](https://www.figma.com/file/cwjgVIiCH4YtKRCSSWKHji/project08?node-id=1%3A3) <br/>
 [Feature 리스트🗄](https://docs.google.com/spreadsheets/d/11tz41NW_KiwJqWJrQRA_aTWBqdjliKSvJFtq_idEmXY/edit#gid=1215517442) <br/>
 
+## 학습정리
+### Week1 Day3 (201118)
+[]()
+
 ## 회의록
 
 <details>
@@ -52,8 +56,3 @@
 
 </details>
 
-## 기술 스터디
-
-<details>
-    <summary>Week 1</summary>
-</details>
