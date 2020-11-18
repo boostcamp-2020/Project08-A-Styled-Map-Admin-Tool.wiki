@@ -3,9 +3,9 @@
 
 ## 문서
 [Ground Rule🤙](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Ground-Rule) <br/>
-[프로젝트 요구사항 분석📑](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D)
-[UI 기획서🖌](https://www.figma.com/file/cwjgVIiCH4YtKRCSSWKHji/project08?node-id=1%3A3)
-[Feature 리스트🗄](https://docs.google.com/spreadsheets/d/11tz41NW_KiwJqWJrQRA_aTWBqdjliKSvJFtq_idEmXY/edit#gid=1215517442)
+[프로젝트 요구사항 분석📑](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D) <br/>
+[UI 기획서🖌](https://www.figma.com/file/cwjgVIiCH4YtKRCSSWKHji/project08?node-id=1%3A3) <br/>
+[Feature 리스트🗄](https://docs.google.com/spreadsheets/d/11tz41NW_KiwJqWJrQRA_aTWBqdjliKSvJFtq_idEmXY/edit#gid=1215517442) <br/>
 
 ## 회의록
 
