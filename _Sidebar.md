@@ -7,6 +7,7 @@
 [UI 기획서🖌](https://www.figma.com/file/cwjgVIiCH4YtKRCSSWKHji/project08?node-id=1%3A3) <br/>
 [Feature 리스트🗄](https://docs.google.com/spreadsheets/d/11tz41NW_KiwJqWJrQRA_aTWBqdjliKSvJFtq_idEmXY/edit#gid=1215517442) <br/>
 
+## [학습공유자료](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%95%99%EC%8A%B5%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
 ## 회의록
 
 <details>
