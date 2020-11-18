@@ -6,15 +6,16 @@
 [프로젝트 요구사항 분석📑](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%B6%84%EC%84%9D) <br/>
 [UI 기획서🖌](https://www.figma.com/file/cwjgVIiCH4YtKRCSSWKHji/project08?node-id=1%3A3) <br/>
 [Feature 리스트🗄](https://docs.google.com/spreadsheets/d/11tz41NW_KiwJqWJrQRA_aTWBqdjliKSvJFtq_idEmXY/edit#gid=1215517442) <br/>
+[학습공유자료:writing_hand:](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%95%99%EC%8A%B5%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
 
-## [학습공유자료](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/%ED%95%99%EC%8A%B5%EA%B3%B5%EC%9C%A0-%EC%9E%90%EB%A3%8C)
 ## 회의록
 
 <details>
     <summary>Week 1</summary>
     <ul>
         <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week1_Day1-회의록'>day1(201116)</a></li>
-<li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week1_Day2-회의록'>day2(201117)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week1_Day2-회의록'>day2(201117)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week1_Day3-%ED%9A%8C%EC%9D%98%EB%A1%9D'>day3(201118)</li>
     </ul>
 
 </details>
