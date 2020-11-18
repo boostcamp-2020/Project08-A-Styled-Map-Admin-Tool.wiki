@@ -52,3 +52,8 @@
 
 </details>
 
+## 기술 스터디
+
+<details>
+    <summary>Week 1</summary>
+</details>
