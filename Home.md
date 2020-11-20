@@ -14,7 +14,7 @@
 - 임병철 멘토님
 <br>
 
-## 기술 스펙 ⚙
+## 기술 스택 ⚙
 - 언어: Typescript
 - 프레임워크: React.js
 - 패키지: Redux, Emotion, Prettier, ESlint, Mapbox
