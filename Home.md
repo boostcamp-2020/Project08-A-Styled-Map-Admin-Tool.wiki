@@ -17,4 +17,4 @@
 ## 기술 스펙 ⚙
 - 언어: Typescript
 - 프레임워크: React.js
-- 패키지: Redux, module-alias, Emotion, Prettier, ESlint, Mapbox
+- 패키지: Redux, Emotion, Prettier, ESlint, Mapbox
