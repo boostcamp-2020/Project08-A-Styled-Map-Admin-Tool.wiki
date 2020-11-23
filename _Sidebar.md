@@ -65,5 +65,6 @@
 
 <details>
     <summary>Week 2</summary>
-<ul> [W02 D01 (201123)](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/week02_day01-Trouble-Shooting)</ul>
+
+- [day01(201123)](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/week02_day01-Trouble-Shooting)
 </details>
