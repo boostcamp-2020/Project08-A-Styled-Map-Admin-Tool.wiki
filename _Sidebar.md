@@ -60,3 +60,6 @@
 
 ## 회고
 [Week 1](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week1-%ED%9A%8C%EA%B3%A0)
+
+## Trouble Shooting
+
