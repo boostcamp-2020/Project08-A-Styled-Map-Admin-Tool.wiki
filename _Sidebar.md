@@ -29,6 +29,7 @@
         <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week2_Day2-회의록'>day2(201124)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week2_Day3-회의록'>day3(201125)</a></li>
         <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week2_Day4-%ED%9A%8C%EC%9D%98%EB%A1%9D'>day4(201126)</a></li>
+        <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week2_Day5-회의록'>day5(201125)</a></li>
     </ul>
      
 </details>
