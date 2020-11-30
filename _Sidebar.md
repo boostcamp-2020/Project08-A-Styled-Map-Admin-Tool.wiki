@@ -36,8 +36,10 @@
 
 <details>
     <summary>Week 3</summary>
+
+
 <ul>
-        
+<li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week3_Day1-회의록')>day1(201130)</a></li>
 </ul>
 
 
