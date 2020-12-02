@@ -1,6 +1,3 @@
----
-tags: project08, 스크럼
----
 Week3 Day2
 ===
 
