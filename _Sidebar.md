@@ -75,6 +75,8 @@
 ## 피어 세션
 [Week 2 32조](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week2-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---%EC%97%B0%EC%A0%95,-%EC%9D%80%EC%86%94,-%EC%A4%80%ED%9D%AC)
 
+[Week 3 22조](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week3-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%EC%9D%80%EC%86%94,-%EC%A4%80%ED%9D%AC)
+
 ## Trouble Shooting
 
 <details>
