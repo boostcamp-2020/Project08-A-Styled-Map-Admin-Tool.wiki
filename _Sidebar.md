@@ -77,6 +77,8 @@
 
 [Week 3 22조](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week3-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%EC%9D%80%EC%86%94,-%EC%A4%80%ED%9D%AC)
 
+[Week 3 23조](https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week-3-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-%EC%9D%80%EC%8B%9D,-%EC%A0%95%ED%9B%88,-%EC%97%B0%EC%A0%95)
+
 ## Trouble Shooting
 
 <details>
