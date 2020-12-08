@@ -53,8 +53,8 @@
     <summary>Week 4</summary>
 <ul>
     <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week4_day01-%EC%8A%A4%ED%81%AC%EB%9F%BC'>day1(201207)</a></li>
+    <li><a href='https://github.com/boostcamp-2020/Project08-A-Styled-Map-Admin-Tool/wiki/Week4_Day02-%ED%9A%8C%EC%9D%98%EB%A1%9D'>day1(201207)</a></li>
 </ul>
-
 
 </details>
 
